@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ceBol' – Katalog Keychain Akrilik</title>
+  <meta name="description" content="Katalog keychain akrilik karakter ceBol'. Pilih warnanya, pesan lewat WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <a class="logo" href="#beranda"><img src="logo.png" alt="ceBol'" width="126" height="44"></a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Menu utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#katalog">Katalog</a>
+      <a href="#kontak">Kontak</a>
+      <a class="btn nav-cta" data-wa href="#" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div class="hero-text">
+        <h1>Pilih Keychain Kesukaanmu!</h1>
+        <p>ceBol itu karakter kecil yang siap nempel di tas, kunci, atau resleting jaket. Ada empat gaya: casual, sekolah, PKL, dan gaul. Tinggal pilih yang paling lo banget.</p>
+        <a class="btn" href="#katalog">Lihat katalog</a>
+      </div>
+      <figure class="hero-photo">
+        <img src="header.jpg" alt="Keychain akrilik ceBol' berambut pink dengan tas selempang kuning">
+      </figure>
+    </section>
+
+    <section id="katalog" class="catalog">
+      <h2>Katalog</h2>
+      <p class="catalog-sub">Empat gaya, satu karakter yang sama. Klik produknya untuk lihat detail, lalu pesan lewat WhatsApp.</p>
+      <div id="product-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer id="kontak" class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h2>Mau pesan?</h2>
+        <p>Pilih gayanya, lalu chat kami lewat WhatsApp. Sebut nama produk dan jumlahnya, sisanya kami bantu.</p>
+        <a class="btn" data-wa href="#" target="_blank" rel="noopener">Chat WhatsApp</a>
+      </div>
+
+      <nav class="footer-col" aria-label="Navigasi footer">
+        <h3>Navigasi</h3>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#katalog">Katalog</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h3>Hubungi kami</h3>
+        <ul>
+          <li><a data-wa-text data-wa href="#" target="_blank" rel="noopener"></a></li>
+          <li><a data-email href="#"></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer-bottom">&copy; <span id="year"></span> ceBol. Semua hak dilindungi.</p>
+  </footer>
+
+  <dialog id="product-dialog" class="modal" aria-labelledby="modal-title">
+    <div class="modal-inner">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Tutup detail produk">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>
+      </button>
+      <div class="modal-media"><img id="modal-img" src="" alt=""></div>
+      <div class="modal-body">
+        <h2 id="modal-title"></h2>
+        <p class="modal-tagline" id="modal-tagline"></p>
+        <p class="modal-price" id="modal-price"></p>
+        <p class="modal-desc" id="modal-desc"></p>
+        <h3>Ciri-ciri karakter</h3>
+        <ul class="modal-features" id="modal-features"></ul>
+        <dl class="modal-specs">
+          <div><dt>Bahan</dt><dd>Akrilik bening</dd></div>
+          <div><dt>Gantungan</dt><dd>Ring besi dan kait rantai</dd></div>
+        </dl>
+        <a class="btn btn-solid" id="modal-order" href="#" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
