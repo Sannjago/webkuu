@@ -10,7 +10,7 @@ const products = [
   {
     id: "casual",
     name: "ceBol Casual",
-    price: 35000,
+    price: 20000,
     image: "cebol-casual.png",
     detailImage: "cebol-casual-detail.png", // foto yang muncul di popup
     alt: "Keychain ceBol' Casual: karakter berambut pink dengan kaos putih, celana navy, dan tas selempang kecil",
@@ -26,7 +26,7 @@ const products = [
   {
     id: "sekolah",
     name: "ceBol Sekolah",
-    price: 35000,
+    price: 20000,
     image: "cebol-sekolah.png",
     detailImage: "cebol-sekolah-detail.png", // foto yang muncul di popup
     alt: "Keychain ceBol' Sekolah: karakter berambut pink dengan seragam putih, dasi biru, dan bawahan plisket biru",
@@ -43,7 +43,7 @@ const products = [
   {
     id: "pkl",
     name: "ceBol PKL",
-    price: 35000,
+    price: 20000,
     image: "cebol-pkl.png",
     detailImage: "cebol-pkl-detail.png", // foto yang muncul di popup
     alt: "Keychain ceBol' PKL: karakter berambut pink dengan headset dan seragam kerja biru kehijauan",
@@ -59,7 +59,7 @@ const products = [
   {
     id: "gaul",
     name: "ceBol Gaul",
-    price: 35000,
+    price: 20000,
     image: "cebol-gaul.png",
     detailImage: "cebol-gaul-detail.png", // foto yang muncul di popup
     alt: "Keychain ceBol' Gaul: karakter berambut ungu dengan topi rajut hijau, sweater merah, dan overall navy",
